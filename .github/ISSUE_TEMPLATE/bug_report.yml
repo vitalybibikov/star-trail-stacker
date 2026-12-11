@@ -1,0 +1,69 @@
+name: Report a problem
+description: Something went wrong in the Studio or on the site.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Star trails
+        - Nightscape
+        - Deep sky
+        - Comet
+        - Planetary
+        - Calibration lab
+        - Not in the Studio (a page or a tool on the site)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, and what you saw. The exact words of any message on screen help most.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: e.g. Safari 26.1, Chrome 143
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system
+      placeholder: e.g. MacBook Air M2, macOS 26.1 / iPhone 16, iOS 26 / Windows 11 PC, 16 GB
+    validations:
+      required: true
+  - type: input
+    id: files
+    attributes:
+      label: Your files
+      description: Camera, file type and roughly how many frames.
+      placeholder: e.g. Sony A7C, ARW, 400 frames + 18 darks
+  - type: input
+    id: version
+    attributes:
+      label: Studio version
+      description: Filled in for you when you come from the Studio. Otherwise leave blank.
+  - type: checkboxes
+    id: sent
+    attributes:
+      label: Private files
+      options:
+        - label: I also pressed Report a problem in the Studio, so you have this run's diagnostics.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here.

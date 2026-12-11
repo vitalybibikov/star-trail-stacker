@@ -1,0 +1,32 @@
+name: Feature request
+description: Something you'd like the stacker to do, or do differently.
+labels: ["feature", "triage"]
+body:
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Star trails
+        - Nightscape
+        - Deep sky
+        - Comet
+        - Planetary
+        - Calibration lab
+        - Not in the Studio (a page or a tool on the site)
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you're trying to do
+      description: The night, the picture you want, and where the stacker gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+  - type: textarea
+    id: example
+    attributes:
+      label: An example
+      description: A screenshot or a link to a picture that shows what you mean.

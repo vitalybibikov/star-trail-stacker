@@ -1,0 +1,26 @@
+name: Question
+description: How do I…? Why does it…?
+labels: ["question", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [guides](https://startrailstacker.com/guides/) and [What the messages mean](https://startrailstacker.com/what-it-refuses/) may already answer it.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Star trails
+        - Nightscape
+        - Deep sky
+        - Comet
+        - Planetary
+        - Calibration lab
+        - Not in the Studio (a page or a tool on the site)
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

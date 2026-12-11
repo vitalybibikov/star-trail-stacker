@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email us
+    url: https://startrailstacker.com/contact/
+    about: support@startrailstacker.com
+  - name: Guides
+    url: https://startrailstacker.com/guides/
+    about: Step-by-step guides for every mode.
+  - name: What the messages mean
+    url: https://startrailstacker.com/what-it-refuses/
+    about: Every refusal the Studio can show, what it means and what to do.
