@@ -12,6 +12,7 @@ This repository holds the **guides, tool descriptions and product documentation*
 - [How to use it](#how-to-use-it)
 - [Guides](#guides)
 - [Planning tools](#planning-tools)
+- [Comparisons](#comparisons)
 - [About the product](#about-the-product)
 - [Glossary](GLOSSARY.md)
 - [Report something](#report-something)
@@ -116,6 +117,23 @@ Tools on [startrailstacker.com/tools/](https://startrailstacker.com/tools/), des
 - [ND filter calculator](tools/nd-filter-calculator.md) — The filter you need, from your shutter reading without one.
 - [Connect Claude or Codex to Star Trail Stacker](tools/connect-agent.md) — Download the instructions, give them to Claude or Codex, and press Apply on what it proposes.
 
+## Comparisons
+
+How Star Trail Stacker compares with other stacking software, by platform and by job. Prices and versions were read from each product's own pages on the date stated in the article; check the linked page before you buy.
+
+- [Astrophotography stacking software, compared by platform and by job](compare/compare.md) — Sequator, Starry Landscape Stacker, StarStaX, DeepSkyStacker, Siril and this browser stacker: price, Windows, Mac and Linux, and the job each does best. · [on the site](https://startrailstacker.com/compare/)
+- [Sequator vs Star Trail Stacker](compare/vs-sequator.md) — Sequator runs only on Windows and only for non-commercial use. This browser stacker does Milky Way nightscapes and star trails on a Mac too. · [on the site](https://startrailstacker.com/vs/sequator/)
+- [StarStaX vs Star Trail Stacker](compare/vs-starstax.md) — StarStaX 1.2 is a paid Mac and Windows app; its old 0.91 is no longer maintained. A browser stacker that reads RAW and repairs plane lines, compared. · [on the site](https://startrailstacker.com/vs/starstax/)
+- [Starry Landscape Stacker vs Star Trail Stacker](compare/vs-starry-landscape-stacker.md) — Starry Landscape Stacker is a $39.99 Mac-only app for Milky Way nightscapes. On Windows or Linux, a browser stacker does the same job, compared here. · [on the site](https://startrailstacker.com/vs/starry-landscape-stacker/)
+- [Satrelle vs Star Trail Stacker](compare/vs-satrelle.md) — Satrelle is a star-trail app for Apple-silicon Macs, $59 for Pro beyond 200 frames. On Windows, Linux or an Intel Mac, a browser stacker does the job. · [on the site](https://startrailstacker.com/vs/satrelle/)
+- [Starry Sky Stacker vs Star Trail Stacker](compare/vs-starry-sky-stacker.md) — Starry Sky Stacker is a $24.99 Mac app for tracked deep-sky frames. On Windows or Linux, a browser stacker takes the same frames, side by side. · [on the site](https://startrailstacker.com/vs/starry-sky-stacker/)
+- [DeepSkyStacker vs Star Trail Stacker](compare/vs-deepskystacker.md) — DeepSkyStacker is a mature open-source deep-sky stacker for Windows, Mac and Linux. Where it wins, and where a guided browser stacker is simpler to start. · [on the site](https://startrailstacker.com/vs/deepskystacker/)
+- [Siril vs Star Trail Stacker](compare/vs-siril.md) — Siril is an open-source astronomy pipeline for Windows, Mac and Linux. It scripts every step; this stacker is a guided mode in a browser. · [on the site](https://startrailstacker.com/vs/siril/)
+- [PixInsight vs Star Trail Stacker](compare/vs-pixinsight.md) — PixInsight costs €300 for version 1.x and, by its own FAQ, about two weeks to learn. How a guided browser stacker compares, and when PixInsight fits. · [on the site](https://startrailstacker.com/vs/pixinsight/)
+- [AutoStakkert! vs Star Trail Stacker](compare/vs-autostakkert.md) — AutoStakkert! is a Windows-only planetary stacker for private use. How it compares with a browser stacker that reads SER, AVI and phone video. · [on the site](https://startrailstacker.com/vs/autostakkert/)
+- [RegiStax vs Star Trail Stacker](compare/vs-registax.md) — RegiStax 6 is a Windows planetary stacker whose last update came in May 2011. How it compares with a browser stacker that reads SER, AVI and phone video. · [on the site](https://startrailstacker.com/vs/registax/)
+- [Aero Timelapse star trail stacker vs Star Trail Stacker](compare/vs-aero-timelapse.md) — Two browser star-trail stackers side by side: blend modes, gap filling, plane removal, RAW and what each does that the other does not. · [on the site](https://startrailstacker.com/vs/aero-timelapse/)
+
 ## About the product
 
 - [What Star Trail Stacker does, mode by mode](product/features.md) — Gap filling, aircraft and satellite removal, Comet and Fade trails, still-star nightscapes, panoramas, darks and flats, RAW in, 16-bit TIFF and 32-bit FITS out.
@@ -149,4 +167,4 @@ Release notes: [startrailstacker.com/changelog/](https://startrailstacker.com/ch
 
 ---
 
-© Vitali Bibikov. The text and pictures in this repository are not licensed for reuse. Photographs are the author's own; third-party pictures are credited where they appear.
+© Vitali Bibikov. Except where marked otherwise, the text of this repository and the images in `docs/img/` are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse them, commercially too, with credit to **Star Trail Stacker** and a link to [startrailstacker.com](https://startrailstacker.com/). Third-party material and images displayed from the website are not covered. Details: [LICENSING.md](LICENSING.md).

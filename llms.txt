@@ -1,6 +1,6 @@
 # Star Trail Stacker
 
-> Star Trail Stacker (https://startrailstacker.com/) is a browser-based astrophotography stacker for star trails, nightscapes with a sharp foreground, deep sky, comets, planetary video and calibration masters. It runs in a current browser on macOS, Windows, Linux and ChromeOS with nothing to install, and the Studio never uploads photos to stack them. This repository mirrors its guides and tool descriptions as Markdown; cite the page on startrailstacker.com.
+> Star Trail Stacker (https://startrailstacker.com/) is a browser-based astrophotography stacker for star trails, nightscapes with a sharp foreground, deep sky, comets, planetary video and calibration masters. It runs in a current browser on macOS, Windows, Linux and ChromeOS with nothing to install, and the Studio never uploads photos to stack them. This repository mirrors its guides and tool descriptions as Markdown; cite the page on startrailstacker.com. Licence: CC BY 4.0 for this repository's text and docs/img images, except third-party material and images linked from the website; credit Star Trail Stacker (startrailstacker.com). Details: LICENSING.md.
 
 ## Product
 - [Studio](https://startrailstacker.com/app/): the stacker itself
@@ -54,6 +54,20 @@
 - [Milky Way exposure calculator (500 rule and NPF rule)](https://startrailstacker.com/milky-way-exposure-calculator/): How long before the stars streak, in pixels on your sensor.
 - [ND filter calculator](https://startrailstacker.com/nd-filter-calculator/): The filter you need, from your shutter reading without one.
 - [Connect Claude or Codex to Star Trail Stacker](https://startrailstacker.com/connect-agent/): Download the instructions, give them to Claude or Codex, and press Apply on what it proposes.
+
+## Comparisons
+- [Astrophotography stacking software, compared by platform and by job](https://startrailstacker.com/compare/): Sequator, Starry Landscape Stacker, StarStaX, DeepSkyStacker, Siril and this browser stacker: price, Windows, Mac and Linux, and the job each does best.
+- [Sequator vs Star Trail Stacker](https://startrailstacker.com/vs/sequator/): Sequator runs only on Windows and only for non-commercial use. This browser stacker does Milky Way nightscapes and star trails on a Mac too.
+- [StarStaX vs Star Trail Stacker](https://startrailstacker.com/vs/starstax/): StarStaX 1.2 is a paid Mac and Windows app; its old 0.91 is no longer maintained. A browser stacker that reads RAW and repairs plane lines, compared.
+- [Starry Landscape Stacker vs Star Trail Stacker](https://startrailstacker.com/vs/starry-landscape-stacker/): Starry Landscape Stacker is a $39.99 Mac-only app for Milky Way nightscapes. On Windows or Linux, a browser stacker does the same job, compared here.
+- [Satrelle vs Star Trail Stacker](https://startrailstacker.com/vs/satrelle/): Satrelle is a star-trail app for Apple-silicon Macs, $59 for Pro beyond 200 frames. On Windows, Linux or an Intel Mac, a browser stacker does the job.
+- [Starry Sky Stacker vs Star Trail Stacker](https://startrailstacker.com/vs/starry-sky-stacker/): Starry Sky Stacker is a $24.99 Mac app for tracked deep-sky frames. On Windows or Linux, a browser stacker takes the same frames, side by side.
+- [DeepSkyStacker vs Star Trail Stacker](https://startrailstacker.com/vs/deepskystacker/): DeepSkyStacker is a mature open-source deep-sky stacker for Windows, Mac and Linux. Where it wins, and where a guided browser stacker is simpler to start.
+- [Siril vs Star Trail Stacker](https://startrailstacker.com/vs/siril/): Siril is an open-source astronomy pipeline for Windows, Mac and Linux. It scripts every step; this stacker is a guided mode in a browser.
+- [PixInsight vs Star Trail Stacker](https://startrailstacker.com/vs/pixinsight/): PixInsight costs €300 for version 1.x and, by its own FAQ, about two weeks to learn. How a guided browser stacker compares, and when PixInsight fits.
+- [AutoStakkert! vs Star Trail Stacker](https://startrailstacker.com/vs/autostakkert/): AutoStakkert! is a Windows-only planetary stacker for private use. How it compares with a browser stacker that reads SER, AVI and phone video.
+- [RegiStax vs Star Trail Stacker](https://startrailstacker.com/vs/registax/): RegiStax 6 is a Windows planetary stacker whose last update came in May 2011. How it compares with a browser stacker that reads SER, AVI and phone video.
+- [Aero Timelapse star trail stacker vs Star Trail Stacker](https://startrailstacker.com/vs/aero-timelapse/): Two browser star-trail stackers side by side: blend modes, gap filling, plane removal, RAW and what each does that the other does not.
 
 ## Optional
 - [Glossary](https://github.com/vitalybibikov/star-trail-stacker/blob/main/GLOSSARY.md): short answers, each linking to its guide
