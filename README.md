@@ -13,6 +13,7 @@ This repository holds the **guides, tool descriptions and product documentation*
 - [Guides](#guides)
 - [Planning tools](#planning-tools)
 - [Comparisons](#comparisons)
+- [Open data](#open-data)
 - [About the product](#about-the-product)
 - [Glossary](GLOSSARY.md)
 - [Report something](#report-something)
@@ -133,6 +134,11 @@ How Star Trail Stacker compares with other stacking software, by platform and by
 - [AutoStakkert! vs Star Trail Stacker](compare/vs-autostakkert.md) — AutoStakkert! is a Windows-only planetary stacker for private use. How it compares with a browser stacker that reads SER, AVI and phone video. · [on the site](https://startrailstacker.com/vs/autostakkert/)
 - [RegiStax vs Star Trail Stacker](compare/vs-registax.md) — RegiStax 6 is a Windows planetary stacker whose last update came in May 2011. How it compares with a browser stacker that reads SER, AVI and phone video. · [on the site](https://startrailstacker.com/vs/registax/)
 - [Aero Timelapse star trail stacker vs Star Trail Stacker](compare/vs-aero-timelapse.md) — Two browser star-trail stackers side by side: blend modes, gap filling, plane removal, RAW and what each does that the other does not. · [on the site](https://startrailstacker.com/vs/aero-timelapse/)
+
+## Open data
+
+- [Star trails night, 13 August 2026](https://huggingface.co/datasets/startrailstacker/star-trails-night-2026-08-13) on Hugging Face: 405 raw frames (Sony A7C, 24 mm) of one complete star trails night, with aircraft, satellites, a meteor and car headlights left in. CC BY 4.0.
+- [These guides as a dataset](https://huggingface.co/datasets/startrailstacker/star-trail-stacker-guides) on Hugging Face: all articles in one JSONL file, with the page URL of each.
 
 ## About the product
 

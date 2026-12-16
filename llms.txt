@@ -69,6 +69,10 @@
 - [RegiStax vs Star Trail Stacker](https://startrailstacker.com/vs/registax/): RegiStax 6 is a Windows planetary stacker whose last update came in May 2011. How it compares with a browser stacker that reads SER, AVI and phone video.
 - [Aero Timelapse star trail stacker vs Star Trail Stacker](https://startrailstacker.com/vs/aero-timelapse/): Two browser star-trail stackers side by side: blend modes, gap filling, plane removal, RAW and what each does that the other does not.
 
+## Open data
+- [Star trails night, 13 August 2026](https://huggingface.co/datasets/startrailstacker/star-trails-night-2026-08-13): 405 raw frames of one star trails night, CC BY 4.0
+- [Guides dataset](https://huggingface.co/datasets/startrailstacker/star-trail-stacker-guides): all articles as JSONL, CC BY 4.0
+
 ## Optional
 - [Glossary](https://github.com/vitalybibikov/star-trail-stacker/blob/main/GLOSSARY.md): short answers, each linking to its guide
 - [Support and issues](https://github.com/vitalybibikov/star-trail-stacker/issues)
