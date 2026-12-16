@@ -1,0 +1,15 @@
+{
+  "title": "Star Trail Stacker: guides to star trail, nightscape and astrophotography stacking",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "<p>Guides, tool descriptions, comparisons and a glossary from <a href=\"https://startrailstacker.com/\">Star Trail Stacker</a>, a browser-based stacker for star trails, nightscapes, deep sky, comets and planetary video. Topics include shooting and stacking star trails, hot pixels and calibration frames (darks, flats, bias), noise and exposure, the Milky Way, meteor showers, northern lights, light pollution and comparisons with other stacking software.</p><p>The current version of every article is its page on startrailstacker.com; this archive is a dated snapshot of the Markdown copies kept in the GitHub repository. Images displayed from the website and third-party material are not part of the licensed content; see LICENSING.md.</p>",
+  "creators": [{"name": "Bibikov, Vitali"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["astrophotography", "star trails", "image stacking", "nightscape", "calibration frames", "dark frames", "flat frames", "hot pixels", "Milky Way", "meteor showers", "northern lights", "light pollution"],
+  "related_identifiers": [
+    {"identifier": "https://startrailstacker.com/", "relation": "isDocumentedBy", "resource_type": "software"},
+    {"identifier": "https://github.com/vitalybibikov/star-trail-stacker", "relation": "isSupplementTo"}
+  ]
+}

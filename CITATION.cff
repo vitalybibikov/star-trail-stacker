@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these guides, please cite them as below and link to startrailstacker.com."
+title: "Star Trail Stacker: guides to star trail, nightscape and astrophotography stacking"
+type: dataset
+authors:
+  - family-names: Bibikov
+    given-names: Vitali
+license: CC-BY-4.0
+url: "https://startrailstacker.com/"
+repository: "https://github.com/vitalybibikov/star-trail-stacker"
+keywords:
+  - astrophotography
+  - star trails
+  - image stacking
+  - calibration frames
