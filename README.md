@@ -1,5 +1,7 @@
 # Star Trail Stacker
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25326230.svg)](https://doi.org/10.5281/zenodo.25326230)
+
 **Star Trail Stacker** is a browser-based astrophotography stacker at **[startrailstacker.com](https://startrailstacker.com/)**. It stacks star trails, nightscapes with a sharp foreground, deep sky, comets, planetary video and calibration masters in a current browser on macOS, Windows, Linux and ChromeOS, with nothing to install. The Studio never uploads your photos to stack them.
 
 This repository holds the **guides, tool descriptions and product documentation** of Star Trail Stacker as Markdown, and it is the public place to **report a problem, ask for a feature or ask a question**. The stacker's source code is not here. Every article links to its page on [startrailstacker.com](https://startrailstacker.com/), which is the current version.
